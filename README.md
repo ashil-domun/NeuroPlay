@@ -1,5 +1,7 @@
 # NeuroPlay — Adaptive Interactive Learning Game
 
+**Project status: Ongoing development.** NeuroPlay began as an academic project, and I intend to keep developing it as my software engineering skills grow. I plan to refine sensor reliability, improve the user experience, expand testing, and implement new features over time.
+
 NeuroPlay is an interactive reaction-time game developed using MATLAB and Arduino as part of my first-year Software Engineering studies at York University. The system combines software programming, hardware integration and real-time sensor processing to create an interactive experience that adapts to the player's performance.
 
 ![Physical NeuroPlay prototype connected to MATLAB](images/prototype.webp)
